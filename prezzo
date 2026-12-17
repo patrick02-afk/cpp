@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+float c, q, pi, psi;
+cout << "Inserisci il prezzo unitario di un prodotto ";
+cin >> c;
+cout << "Ora inserisci la quantità da acquistare ";
+cin >> q;
+psi = c * q;
+pi= psi + (0.22 * psi);
+  cout << "Il prezzo totale senza IVA è " << psi << "€ e il prezzo totale con IVA è " << pi << "€";
+  
+   
+}
