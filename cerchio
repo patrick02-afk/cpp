@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+int r, a, p,d;
+cout <<"Inserisci il valore del raggio in cm ";
+cin >> r;
+d = r*2;
+a = 3.14*(r*r);
+p= 3.14*d;
+cout << "Il perimetro è " << p << "cm e l'area " << a << "cm";
+}
