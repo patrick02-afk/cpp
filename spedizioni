@@ -1,0 +1,30 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+   string tipo_pacco;
+   float p, d, c;
+   cin >> p;
+   cin >> d;
+   cin >> tipo_pacco;
+   if (tipo_pacco==normale && 0 <= d <= 100) {
+       c = 1 * p;
+   }
+   else if (tipo_pacco==normale && 101 <= d <= 500) {
+       c = 1.5 * p;
+   }
+   else if (tipo_pacco==normale && d > 500) {
+       c = 2 * p;
+   }
+   else if (tipo_pacco==urgente && 0 <= d <= 100) {
+       c = 1.5 * p;
+   }
+   else if (tipo_pacco==urgente && 101 <= d <= 500) {
+       c = 2 * p;
+   }
+   else if (tipo_pacco==urgente && d > 500) {
+       c = 3 * p;
+   }
+   cout << c;
+   
+}
